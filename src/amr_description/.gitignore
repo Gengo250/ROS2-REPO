@@ -1,5 +1,0 @@
-__pycache__/
-*.blend1
-validation/*.log
-validation/*.urdf
-validation/*.sdf
